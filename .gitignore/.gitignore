@@ -1,0 +1,7 @@
+# Archivos compilados de Java
+*.class
+
+# Carpetas que crea VS Code
+bin/
+out/
+.vscode/
