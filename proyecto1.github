@@ -1,0 +1,18 @@
+//Elaborar un programa que permita capturar dos numeros y determine el producto de ambos (Debe hacer uso del algoritmo de la multiplicación RUSA)
+import javax.swing.*;
+public class proyecto1 {
+    public static void main(String[] args){
+        int num1, num2, producto = 0;
+        num1 = Integer.parseInt(JOptionPane.showInputDialog("Ingrese el primer numero:"));
+        num2 = Integer.parseInt(JOptionPane.showInputDialog("ingrese el segundo numero:"));
+        while(num2 > 0){
+            if(num2 % 2 != 0){
+                producto = producto + num1;
+
+            }
+            num1 = num1 * 2;
+            num2 = num2 / 2;
+        }
+        JOptionPane.showMessageDialog(null, "El producto es: " + producto); 
+    }
+}
